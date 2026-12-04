@@ -36,8 +36,12 @@ Warehouse safety monitoring with YOLO11: PPE compliance, zone intrusion, occupan
 ## Tech stack
 
 **Languages:** Python · SQL · JavaScript · TypeScript
+
 **Data & ML:** Pandas · NumPy · scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn · Plotly
+
 **BI:** Power BI · Tableau · Excel
+
 **Web:** FastAPI · React · Node.js · Express · REST APIs
+
 **Data & tools:** MySQL · SQLite · DuckDB · Prisma · Docker · Git · GitHub Actions · Jupyter
 
