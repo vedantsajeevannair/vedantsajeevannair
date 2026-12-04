@@ -11,9 +11,9 @@ Final-year Computer Science student at **Symbiosis Institute of Technology, Pune
 
 ## Featured projects
 
-### [Customer Churn Prediction & Explainability Platform](https://github.com/vedantsajeevannair/customer-churn-prediction)
-Churn model trained on **505K+ customer records**. XGBoost reached **0.953 ROC-AUC, 99.3% recall, 93.4% accuracy** on a ~101K stratified hold-out set. Every prediction comes with a SHAP explanation, there's a what-if retention simulator that re-scores live, and batch scoring for 1,000-customer CSVs.
-`Python` `XGBoost` `SHAP` `FastAPI` `React 19` `SQLAlchemy` `Docker` `GitHub Actions`
+### [Customer Churn Prediction Platform](https://github.com/vedantsajeevannair/customer-churn-prediction)
+Churn model trained on **505K+ customer records**. XGBoost reached **0.953 ROC-AUC, 99.3% recall, 93.4% accuracy** on a ~101K stratified hold-out set. It includes a what-if retention simulator that re-scores churn risk live, and batch scoring for 1,000-customer CSVs.
+`Python` `XGBoost` `FastAPI` `React 19` `SQLAlchemy` `Docker` `GitHub Actions`
 
 ### [LUMEN — AI Civic Infrastructure Platform](https://github.com/vedantsajeevannair/lumen-platform) · [live](https://140-238-246-75.sslip.io)
 Team final-year project. Citizens photograph road and civic damage; YOLO and OpenCV models detect it, route the complaint to the right department, and verify the repair. Three-tier app deployed on Oracle Cloud with nginx and an Android client built in CI.
@@ -37,7 +37,7 @@ Warehouse safety monitoring with YOLO11: PPE compliance, zone intrusion, occupan
 
 **Languages:** Python · SQL · JavaScript · TypeScript
 
-**Data & ML:** Pandas · NumPy · scikit-learn · XGBoost · SHAP · Matplotlib · Seaborn · Plotly
+**Data & ML:** Pandas · NumPy · scikit-learn · XGBoost · Matplotlib · Seaborn · Plotly
 
 **BI:** Power BI · Tableau · Excel
 
