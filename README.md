@@ -23,13 +23,9 @@ Team final-year project. Citizens photograph road and civic damage; YOLO and Ope
 Full-stack app to track job applications from Wishlist to Offer. React + Vite frontend, Express REST API and SQLite, with bcrypt + JWT login and per-user data. Dashboard with status counts, interview rate, filters, search and inline status updates. 14 API tests, Docker build and GitHub Actions CI.
 `React` `Vite` `Node.js` `Express` `SQLite` `JWT` `Docker` `GitHub Actions`
 
-### [VAYU — Urban Air Quality Analytics](https://github.com/vedantsajeevannair/vayu-air-quality-analytics)
-Pipeline that loads **376K+ hourly pollutant and weather readings** for 12 Indian cities into a DuckDB star schema, with 23 data-quality gates and a full CPCB National AQI implementation covered by 66 unit tests. Adds next-day AQI forecasting with an alert head for severe-pollution days.
-`Python` `DuckDB` `SQL` `scikit-learn` `Plotly` `pytest`
-
-### [RAGForge](https://github.com/vedantsajeevannair/ragforge)
-Question answering over your own documents: hybrid BM25 + dense retrieval, streamed answers with citations, and an evaluation harness.
-`Python` `FastAPI` `React` `RAG` `LLMs`
+### [VAYU — Urban Air Quality Dashboard](https://github.com/vedantsajeevannair/vayu-air-quality-analytics)
+Interactive Tableau workbook with 4 dashboards (Overview, Seasons & Dust, Pollutants & Weather, Geography & Health) on 16,800+ city-days of air-quality data for 12 Indian cities. The data comes from a Python + DuckDB pipeline that loads 376K+ hourly pollutant and weather readings, runs 23 data-quality checks and computes CPCB National AQI (covered by 66 unit tests).
+`Tableau` `Python` `DuckDB` `SQL` `pytest`
 
 ### [WarehouseAI](https://github.com/vedantsajeevannair/warehouse-ai)
 Warehouse safety monitoring with YOLO11: PPE compliance, zone intrusion, occupancy counts and incident review.
