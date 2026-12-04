@@ -16,7 +16,7 @@ Churn model trained on **505K+ customer records**. XGBoost reached **0.953 ROC-A
 `Python` `XGBoost` `FastAPI` `React 19` `SQLAlchemy` `Docker` `GitHub Actions`
 
 ### [LUMEN — AI Civic Infrastructure Platform](https://github.com/vedantsajeevannair/lumen-platform) · [live](https://140-238-246-75.sslip.io)
-Team final-year project. Citizens photograph road and civic damage; YOLO and OpenCV models detect it, route the complaint to the right department, and verify the repair. Three-tier app deployed on Oracle Cloud with nginx and an Android client built in CI.
+Team final-year project. Citizens photograph road and civic damage; YOLO and OpenCV models detect it, route the complaint to the right department, and verify the repair. Three-tier app deployed on Oracle Cloud with an Android client built in CI.
 `TypeScript` `React` `Express` `Prisma` `FastAPI` `YOLO` `OpenCV` `PyTorch`
 
 ### [JobTrail — Job Application Tracker](https://github.com/vedantsajeevannair/jobtrail)
