@@ -1,10 +1,10 @@
 # Hi, I'm Vedant 👋
 
-Final-year Computer Science student at **Symbiosis Institute of Technology, Pune** (graduating 2027). I build data and ML systems end to end: from a messy dataset to a model, an API and a UI people can actually use.
+Final-year Computer Science student at **Symbiosis Institute of Technology, Pune** (graduating 2027). I build full-stack web apps and work with data: from a database and an API to a UI people can use, and from a messy dataset to a dashboard or a model.
 
-- 🔭 Working on data science, machine learning and full-stack apps
+- 🔭 Working on full-stack development, data analytics and machine learning
 - 🎓 Data Science Intern at Cognifyz IT Solutions (Jun–Jul 2026)
-- 🌱 Open to **Data Analyst, Data Science, Full-Stack and Business Analyst** roles and internships for 2027 (Pune · Mumbai · Bengaluru · Remote)
+- 🌱 Open to **Software Engineer, Full-Stack, Data Analyst, Data Science and AI/ML** roles and internships for 2027 (Pune · Mumbai · Bengaluru · Remote)
 - 📫 [LinkedIn](https://www.linkedin.com/in/vedant-sajeevan-nair-3173b9279/)
 
 ---
@@ -12,20 +12,24 @@ Final-year Computer Science student at **Symbiosis Institute of Technology, Pune
 ## Featured projects
 
 ### [Customer Churn Prediction Platform](https://github.com/vedantsajeevannair/customer-churn-prediction)
-Churn model trained on **505K+ customer records**. XGBoost reached **0.953 ROC-AUC, 99.3% recall, 93.4% accuracy** on a ~101K stratified hold-out set. It includes a what-if retention simulator that re-scores churn risk live, and batch scoring for 1,000-customer CSVs.
-`Python` `XGBoost` `FastAPI` `React 19` `Docker` `GitHub Actions`
+Churn model trained on **505K+ customer records**. Compared Logistic Regression, Random Forest and XGBoost; XGBoost reached **0.953 ROC-AUC, 99.3% recall, 93.4% accuracy** on a ~101K stratified hold-out set. Served through a FastAPI REST API with a React dashboard, a what-if retention simulator and batch scoring for 1,000-customer CSVs.
+`Python` `scikit-learn` `XGBoost` `FastAPI` `React` `Docker`
 
 ### [LUMEN — AI Civic Infrastructure Platform](https://github.com/vedantsajeevannair/lumen-platform) · [live](https://140-238-246-75.sslip.io)
-Team final-year project. Citizens photograph road and civic damage; YOLO and OpenCV models detect it, route the complaint to the right department, and verify the repair. Three-tier app, live on the web, with an Android client built in CI.
-`TypeScript` `React` `Express` `FastAPI` `YOLO` `OpenCV` `PyTorch`
+Team final-year project. Citizens photograph road and civic damage; the complaint is routed to the right department and tracked until the repair is verified. I built the AI service: YOLO11 detection and segmentation models, a relevance classifier that rejects non-civic photos, and image embeddings with GPS distance to flag duplicates.
+`React` `Express` `FastAPI` `YOLO11` `Python`
 
 ### [JobTrail — Job Application Tracker](https://github.com/vedantsajeevannair/jobtrail)
-Full-stack app to track job applications from Wishlist to Offer. React + Vite frontend, Express REST API and SQLite, with bcrypt + JWT login and per-user data. Dashboard with status counts, interview rate, filters, search and inline status updates. 14 API tests, Docker build and GitHub Actions CI.
-`React` `Vite` `Node.js` `Express` `SQLite` `JWT` `Docker` `GitHub Actions`
+Full-stack app to track job applications from Wishlist to Offer. React frontend, Express REST API and SQLite, with bcrypt + JWT login and per-user data. Dashboard with status counts, interview rate, filters, search and inline status updates. 14 API tests, Docker build and CI.
+`React` `Node.js` `Express` `SQL` `JWT` `REST API`
 
 ### [VAYU — Urban Air Quality Dashboard](https://github.com/vedantsajeevannair/vayu-air-quality-analytics)
-Interactive Tableau workbook with 4 dashboards (Overview, Seasons & Dust, Pollutants & Weather, Geography & Health) on 16,800+ city-days of air-quality data for 12 Indian cities. The data comes from a Python + DuckDB pipeline that loads 376K+ hourly pollutant and weather readings, runs 23 data-quality checks and computes CPCB National AQI (covered by 66 unit tests).
-`Tableau` `Python` `DuckDB` `SQL` `pytest`
+Interactive Tableau workbook with 4 dashboards (Overview, Seasons & Dust, Pollutants & Weather, Geography & Health) on 16,800+ city-days of air-quality data for 12 Indian cities. Tracks AQI trends, seasonal patterns, dominant pollutants and WHO/NAAQS limit breaches; shows that wind-blown dust adds about 70 AQI points to Delhi's summer average.
+`Tableau` `SQL`
+
+### [RAGForge](https://github.com/vedantsajeevannair/ragforge)
+Question answering over your own documents with retrieval-augmented generation: documents are chunked, embedded and searched, and answers cite their sources. FastAPI backend with a React frontend.
+`Python` `FastAPI` `RAG` `React`
 
 ### [WarehouseAI](https://github.com/vedantsajeevannair/warehouse-ai)
 Warehouse safety monitoring with YOLO11: PPE compliance, zone intrusion, occupancy counts and incident review.
@@ -35,13 +39,12 @@ Warehouse safety monitoring with YOLO11: PPE compliance, zone intrusion, occupan
 
 ## Tech stack
 
-**Languages:** Python · SQL · JavaScript · TypeScript
+**Languages:** Python · JavaScript · SQL · HTML · CSS
 
-**Data & ML:** Pandas · NumPy · scikit-learn · XGBoost · Matplotlib · Seaborn
+**Web:** React · Node.js · Express · FastAPI · REST APIs · JWT
 
-**BI:** Power BI · Tableau · Excel
+**Data & ML:** Pandas · NumPy · Matplotlib · Seaborn · scikit-learn
 
-**Web:** FastAPI · React · Node.js · Express · REST APIs
+**BI:** Tableau · Excel
 
-**Data & tools:** MySQL · SQLite · DuckDB · Docker · Git · GitHub Actions · Jupyter
-
+**Tools:** Git · GitHub · MySQL · Postman
